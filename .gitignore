@@ -1,0 +1,21 @@
+# Arquivos de lock e backups automáticos do Studio
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxl
+*_autosave*
+*.backup
+
+# Rojo / ferramentas
+sourcemap.json
+/Packages
+/ServerPackages
+/DevPackages
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
